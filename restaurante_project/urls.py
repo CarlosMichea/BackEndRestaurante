@@ -19,6 +19,8 @@ from django.urls import include, path
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    # Endpoints de la API REST con autenticación por Token
+    path('api/', include('api.urls')),
     # Incluimos las URLs del CRUD de platos en la ruta raíz del proyecto
     path('', include('platos.urls')),
 ]
